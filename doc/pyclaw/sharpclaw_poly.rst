@@ -8,7 +8,7 @@ Polynomial reconstructions in SharpClaw
 
 .. note::
 
-   These options are in PyClaw's development version (`clawpack/pyclaw#492 <https://github.com/clawpack/pyclaw/pull/492>`_) and are not yet part of a Clawpack release.
+   These options were added to PyClaw in `clawpack/pyclaw#492 <https://github.com/clawpack/pyclaw/pull/492>`_ and are on PyClaw's master branch, but they are not yet part of a Clawpack release.
 
 .. contents::
    :local:
